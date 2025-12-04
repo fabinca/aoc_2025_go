@@ -2,7 +2,7 @@ package main
 
 import (
 	"fmt"
-	u "github.com/fabinca/aoc_2025_go/utils"
+	u "github.com/fabinca/aoc_2025_go/aoc_utils"
 )
 
 func main() {
