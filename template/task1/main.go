@@ -1,0 +1,17 @@
+package main
+
+import (
+	"fmt"
+	u "github.com/fabinca/aoc_2025_go/utils"
+)
+
+func main() {
+	result := solve("../input.txt")
+	fmt.Println("result: ", result)
+}
+
+func solve(inputfile string) int {
+	lines := u.ReadFileLinesMust(inputfile)
+	total := 0
+	return total
+}
